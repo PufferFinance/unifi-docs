@@ -9,7 +9,7 @@ The [Puffer UniFi Testnet Bridge](https://testnet-sepolia-unifi-bridge.puffer.fi
 You need an EOA wallet, such as MetaMask or Rabby, and some ETH on the chain you are bridging from.
 Contract wallets, such as Safe, can't deposit through the bridge app.
 To deposit, you need Sepolia ETH, which you can get from a public Sepolia faucet.
-For the network details, see [Network & RPC Endpoints](../reference/rpc-endpoints.md#puffer-unifi-testnet-on-sepolia).
+For the network details, see [Network & RPC Endpoints](../reference/rpc-endpoints.md#puffer-unifi-testnet).
 
 | Network                  | Chain ID    | Bridge role |
 | ------------------------ | ----------- | ----------- |

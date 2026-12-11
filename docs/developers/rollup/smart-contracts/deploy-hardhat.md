@@ -11,9 +11,9 @@ Before you begin, ensure you:
 2. [Set up your Hardhat environment](https://hardhat.org/tutorial/setting-up-the-environment#2.-setting-up-the-environment).
 
 :::tip Concrete values for Puffer UniFi Testnet
-- `rpc_https_endpoint` = `https://testnet-unifi-rpc.puffer.fi/`
-- `block_explorer_url` = `https://testnet-unifi-explorer.puffer.fi/`
-- `chain_id` = `2092151908`
+- `rpc_https_endpoint` = `https://testnet-sepolia-unifi-rpc.puffer.fi/`
+- `block_explorer_url` = `https://testnet-sepolia-unifi-explorer.puffer.fi/`
+- `chain_id` = `396776559`
 
 Full list in the [RPC Endpoints Reference](../../reference/rpc-endpoints.md).
 :::
@@ -93,7 +93,7 @@ a few modifications to the `hardhat.config.js` file:
      networks: {
        unifi_testnet: {
          url: RPC_ENDPOINT,
-         chainId: 2092151908,
+         chainId: 396776559,
          accounts: [PRIVATE_KEY],
        },
      },
@@ -132,8 +132,8 @@ To verify a contract, you need to make a few modifications the project.
    ```
 2. Add block explorer url and chain id to the .env file
    ```
-   BLOCK_EXPLORER_URL=https://testnet-unifi-explorer.puffer.fi
-   CHAIN_ID=2092151908
+   BLOCK_EXPLORER_URL=https://testnet-sepolia-unifi-explorer.puffer.fi
+   CHAIN_ID=396776559
    ```
 3. Import `hardhat-verify` in your `hardhat.config.js`:
 

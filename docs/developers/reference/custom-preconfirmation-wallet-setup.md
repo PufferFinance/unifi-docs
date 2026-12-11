@@ -49,10 +49,10 @@ For detailed browser-specific instructions, see:
 5. Click on "Add Custom Network"
 6. Fill the form with the following values:
    - **Network Name**: `Puffer UniFi Testnet`
-   - **RPC URL**: `https://testnet-unifi-rpc.puffer.fi/`
-   - **Chain ID**: `2092151908`
+   - **RPC URL**: `https://testnet-sepolia-unifi-rpc.puffer.fi/`
+   - **Chain ID**: `396776559`
    - **Symbol**: `ETH`
-   - **Block Explorer URL**: `https://testnet-unifi-explorer.puffer.fi/`
+   - **Block Explorer URL**: `https://testnet-sepolia-unifi-explorer.puffer.fi/`
 7. **Important**: Check the "This network supports preconfirmations" option
 8. Click on "Confirm"
 

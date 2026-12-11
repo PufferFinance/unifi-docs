@@ -33,7 +33,8 @@ on this page instead of their timing and prove/finalize sections.
 | L1 | Sepolia (chain ID `11155111`) |
 | L2 chain ID | `396776559` |
 | L2 block time | 2 s |
-| L2 RPC | `https://testnet-sepolia-unifi-rpc.puffer.fi` (HTTPS only, no WebSocket) |
+| L2 RPC | `https://testnet-sepolia-unifi-rpc.puffer.fi` |
+| L2 WebSocket | `wss://testnet-sepolia-unifi-rpc.puffer.fi/ws` |
 | L2 explorer | [testnet-sepolia-unifi-explorer.puffer.fi](https://testnet-sepolia-unifi-explorer.puffer.fi) |
 | L1 explorer | [sepolia.etherscan.io](https://sepolia.etherscan.io) |
 

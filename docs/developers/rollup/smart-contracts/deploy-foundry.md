@@ -21,9 +21,9 @@ Before you begin, ensure you've:
    :::
 
 :::tip Concrete values for Puffer UniFi Testnet
-- `rpc_https_endpoint` = `https://testnet-unifi-rpc.puffer.fi/`
-- `block_explorer_url` = `https://testnet-unifi-explorer.puffer.fi/`
-- `chain_id` = `2092151908`
+- `rpc_https_endpoint` = `https://testnet-sepolia-unifi-rpc.puffer.fi/`
+- `block_explorer_url` = `https://testnet-sepolia-unifi-explorer.puffer.fi/`
+- `chain_id` = `396776559`
 
 Full list in the [RPC Endpoints Reference](../../reference/rpc-endpoints.md).
 :::
@@ -94,8 +94,8 @@ in the [RPC Endpoints Reference](../../reference/rpc-endpoints.md).
 For Puffer UniFi Testnet, the full command is:
 
 ```bash
-forge verify-contract --rpc-url https://testnet-unifi-rpc.puffer.fi/ --verifier blockscout \
-  --verifier-url https://testnet-unifi-explorer.puffer.fi/api <contract_address> src/Counter.sol:Counter
+forge verify-contract --rpc-url https://testnet-sepolia-unifi-rpc.puffer.fi/ --verifier blockscout \
+  --verifier-url https://testnet-sepolia-unifi-explorer.puffer.fi/api <contract_address> src/Counter.sol:Counter
 ```
 
 Alternatively, you can deploy and verify a contract in a single command, run:
