@@ -23,10 +23,10 @@ To connect to the Puffer UniFi Testnet, follow these steps:
 2. Select **Add network** → **Add a network manually**.
 3. Enter the following details:
    - **Network Name**: `Puffer UniFi Testnet`
-   - **RPC URL**: `https://testnet-unifi-rpc.puffer.fi/`
-   - **Chain ID**: `2092151908`
+   - **RPC URL**: `https://testnet-sepolia-unifi-rpc.puffer.fi/`
+   - **Chain ID**: `396776559`
    - **Currency Symbol**: `ETH`
-   - **Block Explorer URL**: `https://testnet-unifi-explorer.puffer.fi/`
+   - **Block Explorer URL**: `https://testnet-sepolia-unifi-explorer.puffer.fi/`
 
 ## 3. Get L2 Testnet Tokens
 
