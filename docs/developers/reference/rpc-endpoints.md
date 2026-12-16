@@ -17,7 +17,7 @@ You can find access information to Puffer UniFi Testnet RPC below:
 | WebSocket URL      | wss://testnet-sepolia-unifi-rpc.puffer.fi/ws |
 | Explorer API (contract verification) | https://testnet-sepolia-unifi-explorer.puffer.fi/api |
 | Bridge             | https://testnet-sepolia-unifi-bridge.puffer.fi/ |
-| Faucet             | https://testnet-unifi-faucet.puffer.fi/   |
+| Faucet             | https://testnet-sepolia-unifi-faucet.puffer.fi/ |
 | Contract Addresses | See [here](./contract-addresses.md#sepolia-testnet) |
 
 Puffer UniFi Testnet settles to the **Sepolia** L1 testnet (chain ID `11155111`). You can also get ETH on the

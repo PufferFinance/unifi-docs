@@ -30,7 +30,9 @@ To connect to the Puffer UniFi Testnet, follow these steps:
 
 ## 3. Get L2 Testnet Tokens
 
-You can get tokens from the [Testnet Faucet](https://testnet-unifi-faucet.puffer.fi/).
+You can get tokens from the [Testnet Faucet](https://testnet-sepolia-unifi-faucet.puffer.fi/). Enter your
+wallet address and complete the captcha. The faucet sends 0.01 ETH, once per address every 24 hours; if you
+ask again sooner, it tells you to wait. For more, bridge Sepolia ETH over the [bridge](./bridge-ui.md).
 
 ## Additional Resources
 
